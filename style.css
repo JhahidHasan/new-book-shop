@@ -1,0 +1,13 @@
+.two{
+    background-color: aqua;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.three{
+    background-color: rgb(206, 227, 44);
+    margin-bottom: 10px;
+    border: 1px solid rgb(203, 34, 34);
+    border-radius: 10px;
+}
